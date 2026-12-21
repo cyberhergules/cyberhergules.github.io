@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samandar Alimashrabov — BMS engineer</title>
+<meta name="claude:search" content="Personal portfolio website of a building automation (BMS) and smart building engineer in Tashkent. Visitors browse six project case studies with photo galleries of SCADA screens, control cabinets, hotel rooms and drawings, read an about section with experience, education and languages, see skills and a certificate, and contact him via Telegram, WhatsApp or email. White page with deep-green accents, like an engineer's online CV or resume site.">
+<meta name="description" content="Samandar Alimashrabov — BMS and smart building engineer in Tashkent. Siemens Desigo CC, Delta Controls Red5, KNX / HDL, DALI. Six building projects including Apex Bank HQ and DoubleTree by Hilton.">
+<meta property="og:title" content="Samandar Alimashrabov — BMS & Smart Building Engineer">
+<meta property="og:description" content="Building automation projects in Tashkent: Siemens Desigo CC SCADA, Delta Controls Red5, KNX / HDL Buspro, DALI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cyberhergules.github.io/">
+<meta property="og:image" content="https://cyberhergules.github.io/img/apex-bank/scada-overview_2026-03-28.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://cyberhergules.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e9f3ee);--mute:light-dark(#4f5660,#a3b7ad);
+  --mist:light-dark(#eafaf2,#0d2017);--line:light-dark(#dde4e0,#1d3a2b);
+  --dot:#00a862;--brand:light-dark(#007a47,#13b26e);--on-brand:light-dark(#ffffff,#04130b);
+  --accent:light-dark(#007a47,#3fd895);--card:light-dark(#ffffff,#0b1a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,5.6vw,60px);letter-spacing:-.02em}
+h2{font-size:clamp(32px,3.8vw,46px);letter-spacing:-.01em}
+h3{font-size:clamp(24px,2.4vw,30px)}
+p{margin:0}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;white-space:nowrap}
+.btn.main{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.btn svg{width:18px;height:18px;flex:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--dot);outline-offset:3px}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head p{color:var(--mute);max-width:34em}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px)}
+nav .me{font-family:"Space Grotesk",sans-serif;font-weight:600;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;align-items:center;gap:22px}
+nav .links a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap;padding-block:12px}
+nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:640px){nav .me{display:none}nav .links{gap:16px;width:100%}nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding-top:clamp(32px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .role{color:var(--accent);font-weight:600;margin-bottom:16px}
+.hero .lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:32em;margin-top:22px}
+.hero .where{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:15px;color:var(--mute)}
+.hero .where span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--dot);margin-right:8px;vertical-align:2px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .more{display:inline-block;margin-top:18px;color:var(--accent);font-weight:600;text-decoration:none;padding-block:10px}
+.portrait{position:relative;margin:0}
+.portrait>img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:20px}
+.scada{position:absolute;left:-12%;bottom:-6%;width:62%;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 24px 48px -20px rgba(0,30,15,.5)}
+.scada img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top left;border-radius:8px}
+.scada p{font-size:13px;color:var(--mute);padding:8px 4px 2px}
+.scada b{color:var(--ink);font-weight:600}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:520px}.portrait>img{aspect-ratio:1/1}.scada{position:relative;left:auto;bottom:auto;width:72%;margin:-56px 12px 0 auto}}
+
+/* figures */
+.figs{background:var(--brand);color:var(--on-brand);padding-block:clamp(36px,5vw,64px)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.figs b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(40px,5vw,64px);line-height:1;font-weight:600}
+.figs span{display:block;margin-top:10px;font-size:15px;line-height:1.45}
+@media(max-width:760px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* projects */
+.jump{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin:-12px 0 clamp(24px,3vw,40px)}
+.jump a{flex:none;text-decoration:none;font-size:14px;padding:10px 16px;border-radius:999px;background:var(--mist)}
+.jump a:hover{background:var(--brand);color:var(--on-brand)}
+.proj{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.proj:first-child{border-top:0;padding-top:0}
+.info{position:sticky;top:96px;align-self:start}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--mute);font-size:15px;margin:14px 0 18px}
+.status{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--accent)}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--dot)}
+.status.done{color:var(--mute)}.status.done::before{background:var(--mute)}
+.proj .role{font-weight:600;margin-bottom:12px}
+.proj ul{margin:0 0 22px;padding-left:20px}
+.proj li{margin-bottom:7px}
+.proj li::marker{color:var(--dot)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--mist)}
+.gal{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:10px;align-content:start}
+.thumb{all:unset;box-sizing:border-box;cursor:zoom-in;border-radius:12px;overflow:hidden;background:var(--mist);aspect-ratio:4/3;position:relative}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.thumb:hover img{transform:scale(1.04)}
+.thumb.big{grid-column:1/-1;aspect-ratio:16/10}
+.thumb .cnt{position:absolute;inset:0;display:grid;place-items:center;background:rgba(4,16,10,.62);color:#fff;font:600 clamp(18px,2vw,24px) "Space Grotesk",sans-serif;text-align:center;line-height:1.2}
+.thumb:focus-visible{outline:3px solid var(--dot);outline-offset:3px}
+@media(max-width:880px){.proj{grid-template-columns:minmax(0,1fr)}.info{position:static}}
+
+/* about */
+.about{background:var(--mist)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.bio p{font-size:clamp(17px,1.5vw,19px);margin-bottom:16px;max-width:34em}
+.bio p:first-of-type{font-size:clamp(20px,2vw,24px);line-height:1.4;font-weight:500}
+.facts h3{font-size:20px;margin:0 0 14px}
+.facts section+section{margin-top:34px}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 18px;padding:12px 0;border-top:1px solid var(--line)}
+.row .when{color:var(--accent);font-weight:600;font-size:15px}
+.row b{font-weight:600}
+.row small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.lang{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 14px;padding:9px 0}
+.lang span{font-weight:600}
+.lang i{order:3;grid-column:1/-1;display:block;height:10px;border-radius:999px;background:color-mix(in srgb,var(--dot) 18%,transparent)}
+.lang i::after{content:"";display:block;height:100%;width:var(--w);border-radius:inherit;background:var(--dot)}
+.lang small{color:var(--mute);font-size:14px}
+@media(max-width:880px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.row{grid-template-columns:minmax(0,1fr)}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,40px)}
+.skill h3{font-size:20px;margin-bottom:12px;padding-bottom:10px;border-bottom:2px solid var(--dot)}
+.skill ul{list-style:none;margin:0;padding:0}
+.skill li{padding:8px 0;border-bottom:1px solid var(--line)}
+.skill li small{display:block;color:var(--mute);font-size:13px}
+@media(max-width:880px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.skills{grid-template-columns:minmax(0,1fr)}}
+.cert{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 24px;align-items:center;margin-top:clamp(36px,5vw,64px);padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.seal{width:60px;height:60px;border-radius:50%;background:var(--brand);color:var(--on-brand);display:grid;place-items:center;font:600 24px "Space Grotesk",sans-serif}
+.cert h3{font-size:22px}
+.cert p{color:var(--mute);margin-top:6px}
+@media(max-width:640px){.cert{grid-template-columns:auto minmax(0,1fr)}.cert .btn{grid-column:1/-1}}
+
+/* contact */
+.contact{background:#06120b;color:#e9f3ee}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.contact .sub{color:#b3c5bc;margin-top:18px;max-width:30em;font-size:18px}
+.ways{display:grid;gap:10px}
+.way{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:16px;padding:14px 18px;border-radius:14px;background:#0d2017;text-decoration:none;border:1px solid #1d3a2b;transition:border-color .2s,background .2s}
+.way:hover{border-color:#3fd895;background:#10281c}
+.way .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#13b26e;color:#04130b}
+.way .ic svg{width:22px;height:22px}
+.way b{display:block;font-weight:600}
+.way small{display:block;color:#b3c5bc;font-size:15px;overflow-wrap:anywhere}
+.way .go{color:#3fd895;font-size:22px}
+footer{background:#06120b;color:#93a69c;font-size:13px;padding:0 max(5vw,16px) 32px}
+footer .wrap{border-top:1px solid #1d3a2b;padding-top:22px}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:min(1400px,96vw);max-height:96vh;color:#fff;overflow:visible}
+dialog::backdrop{background:rgba(3,10,6,.92)}
+dialog img{max-height:80vh;width:auto;margin:auto;border-radius:10px}
+dialog .bar{display:grid;grid-template-columns:44px minmax(0,1fr) 44px 44px;align-items:center;gap:12px;margin-top:14px}
+dialog .cap{font-size:15px}
+dialog .cap small{display:block;color:#a3b7ad;font-size:13px}
+dialog button{width:44px;height:44px;border-radius:50%;border:1.5px solid #fff;background:transparent;color:#fff;font:600 20px/1 Inter,sans-serif;cursor:pointer}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="me" href="#top">Samandar Alimashrabov</a>
+  <div class="links">
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a class="btn main" href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <p class="role">BMS &amp; Smart Building Engineer</p>
+    <h1>Samandar Alimashrabov</h1>
+    <p class="lead">I design, program and commission building management systems — controllers, BACnet, Modbus and KNX integration, and the SCADA screens operators use every day. Six large buildings in Tashkent so far, from a bank headquarters to a Hilton hotel.</p>
+    <p class="where"><span>Tashkent, Uzbekistan</span><span>Digital Solution Trade</span><span>Open to projects</span></p>
+    <div class="btns" id="heroBtns"></div>
+    <a class="more" href="#projects">See my projects ↓</a>
+  </div>
+  <figure class="portrait">
+    <img src="img/about/samandar.jpg" alt="Samandar Alimashrabov in a hard hat on the roof of a building under construction in Tashkent" width="880" height="1080">
+    <div class="scada">
+      <img src="img/apex-bank/thumbs/scada-overview_2026-03-28.jpg" alt="Desigo CC plant overview screen for Apex Bank" width="720" height="394">
+      <p><b>Desigo CC overview I built</b> · Apex Bank HQ</p>
+    </div>
+  </figure>
+</div></header>
+
+<section class="figs" aria-label="Key figures"><div class="wrap">
+  <div><b>6</b><span>large building projects since July 2025</span></div>
+  <div><b>20</b><span>AHUs in one SCADA at Apex Bank HQ</span></div>
+  <div><b>4</b><span>platforms: Siemens, Delta Controls, KNX / HDL, DALI</span></div>
+  <div><b>100%</b><span>score on the Delta Controls Red5 course</span></div>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+  <div class="sec-head">
+    <h2>Projects</h2>
+    <p>What I did on each building, with photos from site. Tap any photo to see the whole set.</p>
+  </div>
+  <div class="jump" id="jump"></div>
+  <div id="list"></div>
+</div></section>
+
+<section class="band about" id="about"><div class="wrap">
+  <div class="bio">
+    <h2 style="margin-bottom:28px">About me</h2>
+    <p>I joined Digital Solution Trade in July 2025 as an assistant engineer. A year and a half later I lead the BMS design of a business centre as chief project engineer.</p>
+    <p>On the way I learned on live buildings: KNX and DALI at the Center of Islamic Civilization, HDL Buspro hotel rooms at DoubleTree by Hilton, Siemens Desigo CC at Globus Hotel and Apex Bank, and Delta Controls Red5 at Dreamlevel. Besides the large projects I have done several private smart homes.</p>
+    <p>Electronics has been my hobby since school: I build with Arduino, ESP and STM32 boards and Raspberry Pi, and design PCBs in EasyEDA and Altium Designer. I use AI tools every day and like to understand how systems work inside.</p>
+  </div>
+  <div class="facts">
+    <section>
+      <h3>Experience</h3>
+      <div class="row"><span class="when">Jul 2025 – now</span><div><b>Digital Solution Trade, Tashkent</b><small>Assistant engineer → BMS programmer (Apex Bank) → chief project engineer (Dreamlevel)</small></div></div>
+    </section>
+    <section>
+      <h3>Education</h3>
+      <div class="row"><span class="when">2024 – 2025</span><div><b>Tashkent State Technical University</b><small>Faculty of Energy, state grant, full-time</small></div></div>
+      <div class="row"><span class="when">Before 2024</span><div><b>Academic lyceum, technical track</b><small>In-depth physics and mathematics; physics certificate</small></div></div>
+    </section>
+    <section>
+      <h3>Languages</h3>
+      <div class="lang"><span>Uzbek</span><i style="--w:100%"></i><small>Native</small></div>
+      <div class="lang"><span>English</span><i style="--w:65%"></i><small>Intermediate</small></div>
+      <div class="lang"><span>Russian</span><i style="--w:50%"></i><small>Conversational</small></div>
+    </section>
+  </div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <div class="sec-head"><h2>Tools and skills</h2><p>Everything here I have used on real buildings, not only in training.</p></div>
+  <div class="skills" id="skillgrid"></div>
+  <div class="cert">
+    <div class="seal" aria-hidden="true">Δ</div>
+    <div>
+      <h3>Intro to Red5 Devices</h3>
+      <p>Delta Controls Technical Training Institute · November 2, 2026 · final grade 100%</p>
+    </div>
+    <a class="btn" href="docs/delta-red5-certificate.pdf" target="_blank" rel="noopener">View certificate</a>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Let's work on your next building</h2>
+    <p class="sub">BMS, SCADA and smart home projects — design, programming and commissioning. Telegram is the fastest way to reach me.</p>
+  </div>
+  <div class="ways" id="ways"></div>
+</div></section>
+<footer><div class="wrap">© <span id="yr"></span> Samandar Alimashrabov · Photos and screens are from my own project work; sensitive details are blurred.</div></footer>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <img id="lbImg" alt="">
+  <div class="bar">
+    <button id="lbPrev" aria-label="Previous photo">‹</button>
+    <p class="cap"><small id="lbNum"></small><span id="lbCap"></span></p>
+    <button id="lbNext" aria-label="Next photo">›</button>
+    <button id="lbClose" aria-label="Close">✕</button>
+  </div>
+</dialog>
+
+<script>
+{
+/* ===== Contacts (leave '' to hide one) ===== */
+const contact = {
+  telegram: 'Engineer_Samandar',
+  whatsapp: '998775502706',
+  phoneShown: '+998 77 550 27 06',
+  email: 'salimashrabov@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/samandar-alimashrabov-375380456/',
+  instagram: 'samandarali06'
+};
+
+const icon = {
+  telegram: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 19.6c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.2l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6l19.2-7.4c.9-.3 1.7.2 1.4 1.6z"/></svg>',
+  whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>',
+  email: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+  linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>',
+  instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>'
+};
+
+const projects = [
+  {
+    id: 'dreamlevel', name: 'Dreamlevel Business Centre', short: 'Dreamlevel', place: 'Tashkent', years: 'Aug 2026 – present', status: 'In progress',
+    role: 'Chief project engineer (GIP) for the BMS',
+    did: [
+      'Designed the complete BMS project in AutoCAD and wrote the equipment specification',
+      'Building the system on Delta Controls Red5 controllers and I/O modules',
+      'Integrating heat-recovery units, VRF, boilers, ventilation fans and the fire alarm system',
+      'SCADA for the building operators'
+    ],
+    tags: ['Delta Controls Red5', 'AutoCAD', 'VRF', 'Heat recovery', 'Fire alarm interface', 'SCADA'],
+    photos: [
+      ['IMG_20260906_120223_461.jpg', 'Dreamlevel Business Centre under construction, VRF outdoor units on the balconies'],
+      ['IMG_20261008_113404_685.jpg', 'Controller board of a heat-recovery unit: universal inputs, analog outputs and RS-485 for BMS integration'],
+      ['IMG_20260906_133557_138.jpg', 'BMS design in AutoCAD: device and controller layout on a floor plan'],
+      ['image_2026-12-21_19-27-05.jpg', 'BMS equipment specification: Red5 controllers, I/O modules, SCADA and power supply'],
+      ['photo_2026-12-21_19-28-17.jpg', 'Fan control panel: breakers, contactors, timers and terminals for BMS signals'],
+      ['photo_2026-09-06_22-14-36.jpg', 'Centrifugal fan with its terminal box, ready for BMS control'],
+      ['photo_2026-09-06_22-14-25.jpg', 'VRF cassette indoor unit before the ceiling is closed'],
+      ['photo_7_2026-12-14_19-44-23.jpg', 'Heat-recovery air handling unit delivered to the roof'],
+      ['photo_3_2026-12-14_19-44-23.jpg', 'Pressure switch on the boiler line, a field input for the BMS'],
+      ['IMG_20261008_114126_507.jpg', 'On the Dreamlevel roof']
+    ]
+  },
+  {
+    id: 'apex-bank', name: 'Apex Bank headquarters', short: 'Apex Bank', place: 'Tashkent city centre', years: 'Nov 2025 – Aug 2026', status: 'Handed over',
+    role: 'BMS programmer — controllers and SCADA',
+    did: [
+      'Configured Siemens PXC automation stations, modules and ports in ABT Site',
+      'Integrated 20 AHUs, 2 chillers, 5 boilers, 2 diesel generators and ventilation fans',
+      'Brought the VRF system in through CoolMaster over BACnet',
+      'Built the Desigo CC SCADA from the tag database: plant overview, VRF, generators, alarms',
+      'Commissioned the system and handed the building over in August 2026'
+    ],
+    tags: ['Siemens Desigo CC', 'ABT Site', 'PXC', 'BACnet', 'CoolMaster', 'Chillers', 'Boilers', 'Diesel generators'],
+    photos: [
+      ['scada-overview_2026-03-28.jpg', 'Desigo CC main overview: boilers, chillers, generators, VRF, fans, pumps and AHUs on one screen'],
+      ['scada-vrf_2026-03-27.jpg', 'VRF page: indoor units per floor with setpoints, fan speed and status via CoolMaster'],
+      ['IMG_20260605_200503_353.jpg', 'Building the diesel generator graphic in the Desigo CC Graphics Editor'],
+      ['IMG_20260427_142922_050.jpg', 'Object Configurator: boiler fault alarm set-up over BACnet'],
+      ['IMG_20260325_142923_416.jpg', 'ABT Site engineering: BACnet references for the VRF indoor units'],
+      ['IMG_20260619_150439_813.jpg', 'The main overview running on site'],
+      ['IMG_20260427_135322_622.jpg', 'Engineering workstation with the conference-hall AHU page'],
+      ['IMG_20260619_140235_924.jpg', 'Desigo CC System Management Console: project started, managers running'],
+      ['IMG_20260223_132429_474.jpg', 'Control panel with a Siemens PXC automation station and SEM62.2 transformer'],
+      ['IMG_20260223_132420_927.jpg', 'CoolMaster VRF gateway on the DIN rail of the BMS panel'],
+      ['1.jpg', 'Floor page in development: exhaust fans, AHU and FCU pumps before live data was linked'],
+      ['2.jpg', 'Chiller room page in development'],
+      ['3.jpg', 'Chiller page in development, before live values were linked'],
+      ['IMG_20260427_135248_369.jpg', 'At the engineering workstation during commissioning']
+    ]
+  },
+  {
+    id: 'doubletree', name: 'DoubleTree by Hilton Tashkent', short: 'DoubleTree by Hilton', place: 'Tashkent', years: '2025 – 2026', status: '',
+    role: 'Assistant engineer and programmer — guest room control',
+    did: [
+      'Worked on the HDL Buspro system with an MHRCU hotel room controller in every guest room',
+      'Fan coils, lighting, doorbell and Granite panels controlled per room',
+      'Took part in setting up the hotel server that links every room controller to the central control room',
+      'Programmed panels and room scenes in the HDL Buspro Setup Tool, e.g. Do Not Disturb and Make Up Room buttons'
+    ],
+    tags: ['HDL Buspro', 'MHRCU room controllers', 'Hotel server', 'Room scenes', 'Fan coils', 'Granite panels'],
+    photos: [
+      ['photo_5_2026-12-21_19-35-28.jpg', 'Guest room: bedside panels and lighting run by the HDL room controller'],
+      ['photo_3_2026-12-21_19-35-28.jpg', 'Guest room cabinet with the HDL Buspro MHRCU room controller and power supply'],
+      ['photo_6_2026-12-21_19-35-28.jpg', 'Programming a room panel (Do Not Disturb / Cleaning) in the HDL Buspro Setup Tool'],
+      ['photo_4_2026-12-21_19-35-28.jpg', 'Finished guest room with cove lighting'],
+      ['photo_2_2026-12-21_19-35-28.jpg', 'DoubleTree by Hilton Tashkent during construction'],
+      ['photo_1_2026-12-21_19-35-28.jpg', 'On site in a finished guest room']
+    ]
+  },
+  {
+    id: 'globus-hotel', name: 'Globus Hotel', short: 'Globus Hotel', place: 'Mirabad district, Tashkent', years: '2025 – 2026', status: 'Handed over',
+    role: 'BMS programmer and SCADA developer',
+    did: [
+      'Programmed Siemens PXC7 controllers and the network topology in ABT Site (TIA Portal)',
+      'Integrated chillers and 8 supply AHUs over Modbus and BACnet',
+      'Built the Desigo CC SCADA: AHU mimics, water reservoir, alarms and event log',
+      'Worked from the automation cabinet and wiring drawings through to commissioning'
+    ],
+    tags: ['Siemens PXC7', 'Desigo CC', 'TIA Portal / ABT Site', 'Modbus', 'BACnet', 'Chillers', 'AHU'],
+    photos: [
+      ['Screenshot_2026-04-02_155930.jpg', 'Desigo CC Graphics Editor: supply AHU mimic with live status panel'],
+      ['Screenshot_2026-06-08_164904.jpg', 'Desigo CC runtime: water reservoir with level, UV lamps and motorised valves'],
+      ['IMG_20251022_142006_644.jpg', 'Commissioned BMS cabinet with Siemens PXC controllers, I/O modules and UPS'],
+      ['home.jpg', 'Automation cabinet: mounting panel layout and isometric view'],
+      ['Screenshot_2026-12-14_191221.jpg', 'BMS structure: main cabinet linked to AHU panels, pump rooms, sensors and lighting'],
+      ['IMG_20260119_183455_184.jpg', 'Siemens PXC7 automation station wired to the TXM I/O bus'],
+      ['Screenshot_2026-12-14_191314.jpg', 'Wiring diagram: PXC7 and PXC5 controllers with TXM modules'],
+      ['IMG_20260119_134535_626.jpg', 'Compact field panel with SEM62.2 transformer and PXC5 controller'],
+      ['IMG_20260119_212659_779.jpg', 'TXM I/O module stack on the PXC island bus'],
+      ['IMG_20251110_133830_081.jpg', 'AHU control panel integrated into the BMS'],
+      ['IMG_20251031_123647_330.jpg', 'Room sensor opened for wiring'],
+      ['IMG_20251226_095645_189.jpg', 'Hotel restaurant, one of the spaces served by the BMS']
+    ]
+  },
+  {
+    id: 'islamic-center', name: 'Center of Islamic Civilization', short: 'Islamic Civilization Center', place: 'Tashkent', years: '2025 – 2026', status: 'Handed over',
+    role: 'KNX engineer — design, programming and interfaces (my first project)',
+    did: [
+      'Prepared the KNX project drawings in AutoCAD',
+      'Programmed the whole HDL KNX system in ETS5',
+      'Integrated DALI lighting for the halls, lobbies and corridors',
+      'Controlled CIAT fan coils from the KNX system',
+      'Designed the iRidium interface for the HDL S10 touch panels and started the iRidium server'
+    ],
+    tags: ['KNX', 'HDL', 'ETS5', 'DALI', 'iRidium', 'AutoCAD', 'Fan coils'],
+    photos: [
+      ['IMG_20260818_143851_574.jpg', 'Main dome hall: DALI-controlled cove lighting and star-pattern downlights'],
+      ['IMG_20261207_141239_785.jpg', 'My iRidium interface on the HDL touch panel: ground floor main menu'],
+      ['IMG_20261207_141247_220.jpg', 'Lighting control screen: DALI zone dimming for lobby and cloakrooms'],
+      ['IMG_20261207_141257_561.jpg', 'Climate control screen: fan coil mode, setpoint and fan speed'],
+      ['IMG_20261207_141036_397.jpg', 'HDL KNX control cabinet: actuators, DALI gateways and power supply'],
+      ['Screenshot_2026-12-14_175537.jpg', 'AutoCAD plan of the first floor: DALI lighting lines and KNX devices'],
+      ['IMG_20261207_140831_218.jpg', 'Conference hall with finished wall-wash and cove lighting'],
+      ['IMG_20261207_141859_079.jpg', 'Second KNX cabinet with HDL actuators and gateways'],
+      ['IMG_20260902_113721_258.jpg', 'Fan coil terminal block: valve and 0–10 V control wiring'],
+      ['IMG_20260829_140631_906.jpg', 'Fan coil control screen during testing'],
+      ['IMG_20260722_120225_542.jpg', 'Commissioning the KNX cabinet'],
+      ['IMG_20260128_150236_999.jpg', 'On site in winter']
+    ]
+  },
+  {
+    id: 'd100', name: 'Private residence D-100', short: 'Residence D-100', place: 'Tashkent', years: '2026 – present', status: 'Design stage',
+    role: 'Smart home and BMS design',
+    did: [
+      'Specifications completed; working drawings in progress',
+      'Systems: AHU, VRF, chiller, boilers, underfloor heating, ventilation, hammam',
+      'DALI lighting and HDL Source 10 Android touch panels',
+      'Delta Controls Red5 controllers with a Niagara 4 supervisor; HDL KNX for the smart home'
+    ],
+    tags: ['Smart home', 'HDL KNX', 'Delta Red5', 'Niagara 4', 'DALI', 'Specifications'],
+    photos: [
+      ['Screenshot_2026-12-15_094302.jpg', 'Front-panel layouts of the automation cabinets'],
+      ['Screenshot_2026-12-15_094032.jpg', 'BMS specification: Red5 controllers, I/O modules and JACE 9000 supervisor'],
+      ['Screenshot_2026-12-15_093933.jpg', 'Smart home specification: HDL KNX gateway, power supplies and actuators']
+    ]
+  }
+];
+
+const skills = [
+  ['Siemens', [['Desigo CC', 'SCADA graphics, alarms, object configuration'], ['ABT Site / TIA Portal', 'PXC controller programming and topology'], ['PXC7 / PXC5, TXM I/O', 'automation stations and modules']]],
+  ['Delta Controls', [['Red5 controllers and modules', 'certified, 100% grade'], ['Niagara 4 / JACE 9000', 'supervisor, in design'], ['BMS design', 'as chief project engineer']]],
+  ['KNX and HDL', [['ETS5', 'full system programming'], ['HDL Buspro and HDL Studio', 'hotel rooms, panels, scenes'], ['iHMS hotel server, iRidium', 'central control and touch-panel interfaces']]],
+  ['Protocols', [['BACnet', 'chillers, boilers, VRF'], ['Modbus', 'chillers and third-party plant'], ['DALI', 'lighting integration'], ['CoolMaster', 'VRF to BMS gateway']]],
+  ['Plant I have integrated', [['AHUs and heat-recovery units', ''], ['Chillers, boilers, fan coils, VRF', ''], ['Diesel generators, pumps, fans, fire alarm', '']]],
+  ['Design and electronics', [['AutoCAD', 'BMS and KNX drawings, cabinet layouts'], ['EasyEDA, Altium Designer', 'PCB design'], ['Arduino, ESP, STM32, Raspberry Pi', 'own electronics projects']]]
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* contacts */
+const ways = [];
+if (contact.telegram) ways.push(['telegram', 'Telegram', '@' + contact.telegram, 'https://t.me/' + contact.telegram]);
+if (contact.whatsapp) ways.push(['whatsapp', 'WhatsApp', contact.phoneShown, 'https://wa.me/' + contact.whatsapp]);
+if (contact.linkedin) ways.push(['linkedin', 'LinkedIn', 'Samandar Alimashrabov', contact.linkedin]);
+if (contact.email) ways.push(['email', 'Email', contact.email, 'mailto:' + contact.email]);
+if (contact.instagram) ways.push(['instagram', 'Instagram', '@' + contact.instagram, 'https://www.instagram.com/' + contact.instagram + '/']);
+const ext = u => u.startsWith('http') ? ' target="_blank" rel="noopener"' : '';
+document.getElementById('ways').innerHTML = ways.map(w =>
+  `<a class="way" href="${esc(w[3])}"${ext(w[3])}><span class="ic">${icon[w[0]]}</span><span><b>${esc(w[1])}</b><small>${esc(w[2])}</small></span><span class="go" aria-hidden="true">→</span></a>`).join('');
+document.getElementById('heroBtns').innerHTML = ways.slice(0, 2).map((w, i) =>
+  `<a class="btn${i ? '' : ' main'}" href="${esc(w[3])}"${ext(w[3])}>${icon[w[0]]}${esc(w[1])}</a>`).join('');
+
+/* projects */
+document.getElementById('jump').innerHTML = projects.map(p => `<a href="#p-${p.id}">${esc(p.short)}</a>`).join('');
+document.getElementById('list').innerHTML = projects.map((p, pi) => {
+  const small = p.photos.slice(1, 4);
+  const rest = p.photos.length - 4;
+  const tile = (ph, i, cls, more) => `<button class="thumb${cls}" data-p="${pi}" data-i="${i}" aria-label="Open photo ${i + 1} of ${p.photos.length}: ${esc(ph[1])}"><img src="img/${p.id}/thumbs/${ph[0]}" alt="${esc(ph[1])}" loading="lazy">${more}</button>`;
+  const gal = tile(p.photos[0], 0, ' big', '') + small.map((ph, j) =>
+    tile(ph, j + 1, '', (j === small.length - 1 && rest > 0) ? `<span class="cnt">+${rest}<br>photos</span>` : '')).join('');
+  const st = p.status ? `<span class="status${p.status === 'Handed over' ? ' done' : ''}">${esc(p.status)}</span>` : '';
+  return `<article class="proj" id="p-${p.id}">
+    <div class="info">
+      <h3>${esc(p.name)}</h3>
+      <div class="meta">${st}<span>${esc(p.years)}</span><span>${esc(p.place)}</span></div>
+      <p class="role">${esc(p.role)}</p>
+      <ul>${p.did.map(d => `<li>${esc(d)}</li>`).join('')}</ul>
+      <div class="chips">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
+    </div>
+    <div class="gal" style="--n:${Math.max(1, small.length)}">${gal}</div>
+  </article>`;
+}).join('');
+
+document.getElementById('skillgrid').innerHTML = skills.map(g =>
+  `<div class="skill"><h3>${esc(g[0])}</h3><ul>${g[1].map(s => `<li>${esc(s[0])}${s[1] ? `<small>${esc(s[1])}</small>` : ''}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* lightbox: browses one project's photos */
+const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap'), lbNum = document.getElementById('lbNum');
+let P = 0, I = 0;
+const show = i => {
+  const ph = projects[P].photos; I = (i + ph.length) % ph.length;
+  lbImg.src = `img/${projects[P].id}/${ph[I][0]}`; lbImg.alt = ph[I][1];
+  lbNum.textContent = `${projects[P].name} · ${I + 1} / ${ph.length}`; lbCap.textContent = ph[I][1];
+};
+document.getElementById('list').addEventListener('click', e => {
+  const t = e.target.closest('.thumb'); if (!t) return;
+  P = +t.dataset.p; show(+t.dataset.i); lb.showModal();
+});
+document.getElementById('lbPrev').onclick = () => show(I - 1);
+document.getElementById('lbNext').onclick = () => show(I + 1);
+document.getElementById('lbClose').onclick = () => lb.close();
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(I - 1); if (e.key === 'ArrowRight') show(I + 1); });
+let x0 = null;
+lb.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+lb.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) show(I + (dx < 0 ? 1 : -1)); x0 = null; });
+}
+</script>
+</body>
+</html>
